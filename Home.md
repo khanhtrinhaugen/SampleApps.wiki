@@ -1,1 +1,1 @@
-Welcome to the SampleApps wiki! aaaaaa   bbbbbbbbb
+Welcome to the SampleApps wiki!
